@@ -18,12 +18,12 @@ Set gabia infra
     * service mariadb start
     * mysqladmin password 
     * mysql -uroot
-        - MariaDB [(none)]> create database office_w***;
-        - MariaDB [(none)]> create user 'office_***'@'%' identified by '****';
-        - MariaDB [(none)]> create user 'office_***'@'localhost' identified by '****';
+        - MariaDB [(none)]> create database office_wxxx;
+        - MariaDB [(none)]> create user 'office_xxx'@'%' identified by 'xxxx';
+        - MariaDB [(none)]> create user 'office_xxx'@'localhost' identified by 'xxxx';
         - MariaDB [(none)]> flush privileges;
-        - MariaDB [(none)]> grant all privileges on office_w***.* to 'office_***'@'%';
-        - MariaDB [(none)]> grant all privileges on office_w***.* to 'office_***'@'localhost';
+        - MariaDB [(none)]> grant all privileges on office_wxxx.* to 'office_xxx'@'%';
+        - MariaDB [(none)]> grant all privileges on office_wxxx.* to 'office_xxx'@'localhost';
     * systemctl enable mariadb.service
 
 * Apache2
