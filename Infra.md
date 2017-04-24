@@ -6,6 +6,9 @@ Set gabia infra
     * Storage : 100GB
     * change password - passwd
 
+* Domain
+    - in gabia
+
 * Mysql
     * yum install mariadb-server mariadb-devel
     * yum list installed | grep maria
