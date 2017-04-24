@@ -15,10 +15,18 @@ Set gabia infra
     * service mariadb start
     * mysqladmin password 
     * mysql -uroot
-        - MariaDB [(none)]> create database office_wide;
-        - MariaDB [(none)]> create user 'office_dba'@'%' identified by '****';
-        - MariaDB [(none)]> create user 'office_dba'@'localhost' identified by '****';
+        - MariaDB [(none)]> create database office_w***;
+        - MariaDB [(none)]> create user 'office_***'@'%' identified by '****';
+        - MariaDB [(none)]> create user 'office_***'@'localhost' identified by '****';
         - MariaDB [(none)]> flush privileges;
-        - MariaDB [(none)]> grant all privileges on office_wide.* to 'office_dba'@'%';
-        - MariaDB [(none)]> grant all privileges on office_wide.* to 'office_dba'@'localhost';
+        - MariaDB [(none)]> grant all privileges on office_w***.* to 'office_***'@'%';
+        - MariaDB [(none)]> grant all privileges on office_w***.* to 'office_***'@'localhost';
     * systemctl enable mariadb.service
+
+* Apache2
+    * yum install httpd
+    * systemctl enable httpd.service 
+    * systemctl start httpd
+    * vi /etc/httpd/conf/http.conf
+        - ServerName office-w***.com
+    * vi /etc/httpd/conf.d/vhost.conf
