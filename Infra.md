@@ -33,3 +33,7 @@ Set gabia infra
     * vi /etc/httpd/conf/http.conf
         - ServerName office-w***.com
     * vi /etc/httpd/conf.d/vhost.conf
+
+* Tomcat8
+    * /opt/tomcat
+        - /logs
