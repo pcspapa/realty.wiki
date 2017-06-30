@@ -35,5 +35,9 @@ Set gabia infra
     * vi /etc/httpd/conf.d/vhost.conf
 
 * Tomcat8
+    * sudo systemctl restart tomcat
+    * /etc/systemd/system/tomcat.service
+        - set JAVA_OPTS -Dspring.profiles.active=dev'
+        - sudo systemctl daemon-reload
     * /opt/tomcat
         - /logs
